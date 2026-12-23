@@ -1,45 +1,48 @@
-# Bike Purchase Analysis | Excel
+# Bike Purchase Analysis | Microsoft Excel
 
-An Excel-based portfolio project exploring a bike-purchase dataset. This repository includes the source workbook and a screenshot of the Excel report.
+This repository contains an Excel project built around a bike-purchase dataset, along with an image preview of the report.
 
 ## Business objective
 
-Explore customer characteristics in the dataset and examine how purchase behaviour differs across customer groups. The project demonstrates a spreadsheet workflow used by business analysts: organizing source data, summarizing information and presenting results in a report for a business audience.
+Explore the bike-purchase dataset and present information in a format that a business audience can review. The project demonstrates a spreadsheet-based analysis and reporting workflow.
 
 ## Project files
 
-| File | Description |
+| File | Purpose |
 |---|---|
-| `Excel Project Dataset.xlsx` | Source Excel workbook containing the project dataset. |
-| `EXCELREPORTSS1.png` | Screenshot preview of the Excel report. |
+| [Excel Project Dataset.xlsx](Excel%20Project%20Dataset.xlsx) | Excel workbook containing the project data and analysis work. Open it to inspect the worksheets and calculations. |
+| [EXCELREPORTSS1.png](EXCELREPORTSS1.png) | Image preview of the report. |
 
-## Tools and techniques
+## Tools and analyst skills
 
 - Microsoft Excel
-- Data organization and preparation
+- Working with structured tabular data
 - Sorting and filtering
-- Summary analysis and reporting
-- Excel charts and dashboard presentation
+- Spreadsheet-based analysis
+- Report formatting and visual communication
 
 ## Report preview
 
 ![Bike Purchase Analysis report preview](EXCELREPORTSS1.png)
 
-## How to review the project
+## How to review
 
-1. Open `Excel Project Dataset.xlsx` in Microsoft Excel.
-2. Review the source data and the report/dashboard included in the workbook.
+1. Open the Excel workbook in Microsoft Excel.
+2. Review the source data and analysis worksheets.
 3. Compare the workbook with the report preview above.
+4. Inspect formulas and summaries to understand how the report is produced.
 
-## What this project demonstrates
+## Recruiter review guide
 
-- Working with a tabular dataset in Excel.
-- Summarizing information for business review.
-- Presenting analysis in a visual report.
-- Organizing a workbook so another person can inspect the source and output.
+This project is intended to show how spreadsheet data can be organized and communicated. When reviewing the workbook, focus on the structure of the analysis, the clarity of the report and whether the calculations support the conclusions.
 
-## Further improvements
+## Recommended next improvements
 
-To make the analysis more decision-ready, the next iteration should document the exact data-cleaning steps, define each KPI, state the key numerical findings and add a short recommendation for the intended business audience. Those findings should be recorded only after verifying the workbook calculations.
+For a stronger business-analysis case study, a future revision should document:
+- The business questions being answered.
+- Data-cleaning steps and assumptions.
+- KPI definitions and calculation logic.
+- The most important verified numerical findings.
+- Recommendations tied directly to those findings.
 
-**Transparency note:** This README describes the files currently committed to the repository. It does not claim numerical findings that have not been independently checked against the workbook.
+**Data integrity note:** This README does not add numerical findings or recommendations that have not been checked against the workbook.
