@@ -32,17 +32,3 @@ Explore the bike-purchase dataset and present information in a format that a bus
 3. Compare the workbook with the report preview above.
 4. Inspect formulas and summaries to understand how the report is produced.
 
-## Recruiter review guide
-
-This project is intended to show how spreadsheet data can be organized and communicated. When reviewing the workbook, focus on the structure of the analysis, the clarity of the report and whether the calculations support the conclusions.
-
-## Recommended next improvements
-
-For a stronger business-analysis case study, a future revision should document:
-- The business questions being answered.
-- Data-cleaning steps and assumptions.
-- KPI definitions and calculation logic.
-- The most important verified numerical findings.
-- Recommendations tied directly to those findings.
-
-**Data integrity note:** This README does not add numerical findings or recommendations that have not been checked against the workbook.
